@@ -26,7 +26,7 @@
       <div class="fc-body">
         <span class="fc-label">Obra destacada</span>
         <h3>The Matrix</h3>
-        <span class="card-link">Ver ficha →</span>
+        <span class="card-link">Ver fichca →</span>
       </div>
     </a>
   </section>
