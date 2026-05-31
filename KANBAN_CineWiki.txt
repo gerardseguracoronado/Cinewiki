@@ -1,0 +1,165 @@
+====================================================
+   KANBAN - CineWiki (Projecte Web PHP/MySQL)
+   Gerard Segura Coronado
+====================================================
+
+COLUMNES: PENDENT | EN PROCÉS | FET
+
+====================================================
+1. PLANIFICACIÓ I CONFIGURACIÓ INICIAL
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Configurar XAMPP (Apache + MySQL) | FET | Gerard | 0.5h |
+| Crear base de dades MySQL (cinewiki) | FET | Gerard | 0.5h |
+| Crear estructura de carpetes del projecte | FET | Gerard | 0.5h |
+| Inicialitzar repositori Git | FET | Gerard | 0.5h |
+| Crear repositori a GitHub | FET | Gerard | 0.5h |
+| Fer primera pujada al repositori | FET | Gerard | 0.5h |
+
+====================================================
+2. DISSENY I ESTIL VISUAL
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Definir paleta de colors (tema fosc) | FET | Gerard | 0.5h |
+| Crear styles.css amb variables CSS | FET | Gerard | 1h |
+| Dissenyar header sticky amb blur | FET | Gerard | 0.5h |
+| Dissenyar navegació amb enllaços | FET | Gerard | 0.5h |
+| Crear sistema responsive amb clamp() | FET | Gerard | 1h |
+| Dissenyar secció hero (2 columnes) | FET | Gerard | 1h |
+| Dissenyar targetes d'inici (3 columnes) | FET | Gerard | 0.5h |
+| Dissenyar graella Wiki (4 columnes) | FET | Gerard | 1h |
+| Crear estils per a targetes destacades | FET | Gerard | 0.5h |
+| Dissenyar footer | FET | Gerard | 0.25h |
+
+====================================================
+3. NAVEGACIÓ I SESSIONS
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Crear nav.php (lògica de sessió) | FET | Gerard | 1h |
+| Crear nav-html.php (HTML del menú) | FET | Gerard | 0.5h |
+| Implementar enllaç Admin només per a rol admin | FET | Gerard | 0.5h |
+| Afegir nom d'usuari al menú quan està logat | FET | Gerard | 0.25h |
+| Afegir botó "Cerrar sesión" al menú | FET | Gerard | 0.25h |
+| Estilitzar botons admin/logout amb colors subtils | FET | Gerard | 0.5h |
+| Afegir línia separadora al menú | FET | Gerard | 0.25h |
+| Afegir botons "Iniciar sesión" i "Registrarse" al hero | FET | Gerard | 0.5h |
+| Convertir totes les pàgines .html a .php | FET | Gerard | 1h |
+| Eliminar pàgina Noticias.php i enllaç | FET | Gerard | 0.25h |
+
+====================================================
+4. AUTENTICACIÓ (LOGIN / REGISTRE)
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Crear backend/conexion.php (connexió MySQL) | FET | Gerard | 0.5h |
+| Crear backend/registro.php (registre d'usuaris) | FET | Gerard | 1h |
+| Crear backend/login.php (inici de sessió) | FET | Gerard | 1h |
+| Crear backend/logout.php (tancar sessió) | FET | Gerard | 0.25h |
+| Crear login.php (pàgina d'inici de sessió) | FET | Gerard | 1h |
+| Crear registro.php (pàgina de registre) | FET | Gerard | 1h |
+| Redirigir admin a admin/index.php després de login | FET | Gerard | 0.5h |
+| Redirigir usuari normal a index.php després de login | FET | Gerard | 0.25h |
+| Dissenyar formularis d'autenticació escalables | FET | Gerard | 1h |
+| Validar camps de formulari (email, contrasenya) | FET | Gerard | 0.5h |
+
+====================================================
+5. PANELL D'ADMINISTRACIÓ
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Crear admin/login.php (login d'admin) | FET | Gerard | 0.5h |
+| Crear admin/verificar.php (verificació de sessió) | FET | Gerard | 0.5h |
+| Crear admin/index.php (dashboard) | FET | Gerard | 1h |
+| Crear admin/usuarios.php (gestió d'usuaris) | FET | Gerard | 1.5h |
+| Crear admin/comentarios.php (gestió de comentaris) | FET | Gerard | 1h |
+| Crear admin/backup.php (còpia de seguretat BD) | FET | Gerard | 1.5h |
+| Crear admin/logout.php | FET | Gerard | 0.25h |
+| Afegir columna created_at a taula usuarios | FET | Gerard | 0.5h |
+| Arreglar error SQL al panell admin | FET | Gerard | 0.5h |
+| Dissenyar admin/estilo.css (tema fosc admin) | FET | Gerard | 1h |
+| Crear sidebar d'admin amb posició fixed | FET | Gerard | 0.5h |
+
+====================================================
+6. PÀGINES PÚBLIQUES
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Crear index.php (portada amb hero + targetes) | FET | Gerard | 1.5h |
+| Crear Wiki.php (graella de 32 pel·lícules i sèries) | FET | Gerard | 2h |
+| Crear Foro.php (fòrum amb comentaris a BD) | FET | Gerard | 1.5h |
+| Crear contacto.php (formulari de contacte) | FET | Gerard | 1h |
+| Crear 16 pàgines de detall de pel·lícules | FET | Gerard | 3h |
+| Crear 16 pàgines de detall de sèries | FET | Gerard | 3h |
+| Estilitzar botons del Foro/Contacto (blanc translúcid) | FET | Gerard | 0.5h |
+| Afegir targeta destacada (Matrix) al hero | FET | Gerard | 0.5h |
+
+====================================================
+7. CONTINGUT MULTIMÈDIA
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Descarregar 16 imatges .webp de pel·lícules | FET | Gerard | 1h |
+| Descarregar 16 imatges .webp de sèries | FET | Gerard | 1h |
+| Col·locar imatges a la carpeta img/ | FET | Gerard | 0.5h |
+| Enllaçar cada imatge a la seva fitxa corresponent | FET | Gerard | 1h |
+
+====================================================
+8. CONFIGURACIÓ DE XARXA I ACCÉS
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Configurar Apache per a accés per IP | FET | Gerard | 0.5h |
+| Obrir port 80 al firewall de Windows | FET | Gerard | 0.5h |
+| Comprovar accés des d' altres dispositius | FET | Gerard | 0.5h |
+| Solucionar canvi d'IP (DHCP) | FET | Gerard | 0.25h |
+
+====================================================
+9. SCRIPT DE CONFIGURACIÓ (SETUP)
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Crear backend/setup.php | FET | Gerard | 1h |
+| Crear compte admin per defecte | FET | Gerard | 0.25h |
+| Afegir columna created_at automàticament | FET | Gerard | 0.5h |
+
+====================================================
+10. DOCUMENTACIÓ I PRESENTACIÓ
+====================================================
+
+| Tasca | Columna | Assignat | Hores |
+|-------|---------|----------|-------|
+| Crear tauler Kanban del projecte | FET | Gerard | 1h |
+| Calcular hores totals dedicades | FET | Gerard | 0.25h |
+| Pujar Kanban al repositori GitHub | -- | Gerard | -- |
+
+====================================================
+RESUM D'HORES
+====================================================
+
+| Bloc | Hores |
+|------|-------|
+| 1. Planificació i configuració inicial | 3h |
+| 2. Disseny i estil visual | 5.75h |
+| 3. Navegació i sessions | 3.75h |
+| 4. Autenticació (Login/Registre) | 5.75h |
+| 5. Panell d'administració | 8.75h |
+| 6. Pàgines públiques | 14.5h |
+| 7. Contingut multimèdia | 3.5h |
+| 8. Configuració de xarxa i accés | 1.75h |
+| 9. Script de configuració (setup) | 1.75h |
+| 10. Documentació i presentació | 1.25h |
+| **TOTAL** | **49.75h** |
+
+====================================================
